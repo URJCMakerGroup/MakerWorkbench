@@ -43,8 +43,6 @@ from fcfun import V0, VX, VY, VZ, V0ROT, addBox, addCyl, addCyl_pos, fillet_len
 from fcfun import VXN, VYN, VZN
 from fcfun import addBolt, addBoltNut_hole, NutHole
 
-logging.basicConfig(level=logging.DEBUG,
-                    format='%(%(levelname)s - %(message)s')
 
 logger = logging.getLogger(__name__)
 
@@ -706,7 +704,7 @@ class MisumiAlu30s6w8(object):
             else:
                 zpos = 0
         else:
-            logging.debug("wrong argument")
+            logger.debug("wrong argument")
 
         self.Sk.Placement.Rotation = rot
         self.Sk.Placement.Base = FreeCAD.Vector(xpos, ypos, zpos)

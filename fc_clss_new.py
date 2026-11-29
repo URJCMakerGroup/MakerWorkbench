@@ -14,7 +14,6 @@ from fcfun import V0, VX, VY, VZ, V0ROT
 import kcomp
 import shp_clss
 
-logging.basicConfig(level=logging.DEBUG)
 logger = logging.getLogger(__name__)
 
 

@@ -45,8 +45,6 @@ from kcomp import TOL
 
 stl_dir = "/stl/"
 
-logging.basicConfig(level=logging.DEBUG,
-                    format='%(%(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
 
 # ----------- class AluProfBracketPerp -----------------------------------

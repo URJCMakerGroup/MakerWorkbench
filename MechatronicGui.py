@@ -56,7 +56,6 @@ import tensioner_clss_new
 
 __dir__ = os.path.dirname(__file__)
 
-logging.basicConfig(level=logging.DEBUG)
 logger = logging.getLogger(__name__)
 
 if FreeCAD.Gui.ActiveDocument is None:

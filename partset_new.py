@@ -12,8 +12,6 @@ from NuevaClase import Obj3D
 
 from fcfun import V0, VX, VY, VZ
 
-logging.basicConfig(level=logging.DEBUG,
-                    format='%(%(levelname)s - %(message)s')
 
 logger = logging.getLogger(__name__)
 

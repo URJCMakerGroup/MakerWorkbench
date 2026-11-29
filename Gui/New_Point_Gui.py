@@ -7,7 +7,6 @@ import logging
 
 __dir__ = os.path.dirname(__file__)
 
-logging.basicConfig(level=logging.DEBUG)
 logger = logging.getLogger(__name__)
 
 
