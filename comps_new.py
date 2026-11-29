@@ -30,8 +30,6 @@ from NuevaClase import Obj3D
 
 from fcfun import V0, VX, VY, VZ, addCyl_pos
 
-logging.basicConfig(level=logging.DEBUG,
-                    format='%(%(levelname)s - %(message)s')
 
 logger = logging.getLogger(__name__)
 
@@ -1938,7 +1936,7 @@ class MisumiAlu30s6w8 (Obj3D):  # TODO
             else:
                 zpos = 0
         else:
-            logging.debug("wrong argument")
+            logger.debug("wrong argument")
               
         self.Sk.Placement.Rotation = rot
         self.Sk.Placement.Base = FreeCAD.Vector(xpos, ypos, zpos)

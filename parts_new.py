@@ -13,7 +13,6 @@ from NuevaClase import Obj3D
 from fcfun import V0, VX, VY, VZ
 from kcomp import TOL
 
-logging.basicConfig(level=logging.DEBUG)
 logger = logging.getLogger(__name__)
 
 

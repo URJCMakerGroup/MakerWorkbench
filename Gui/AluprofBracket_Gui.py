@@ -9,7 +9,6 @@ from Gui.Advance_Placement_Gui import Advance_Placement_TaskPanel
 from Gui.function_Gui import set_place, ortonormal_axis
 __dir__ = os.path.dirname(__file__)
 
-logging.basicConfig(level=logging.DEBUG)
 logger = logging.getLogger(__name__)
 
 maxnum = 1e10000

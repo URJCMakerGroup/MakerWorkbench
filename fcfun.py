@@ -35,7 +35,6 @@ import kcomp
 from kcomp import LAYER3D_H
 
 
-logging.basicConfig(level=logging.DEBUG)
 logger = logging.getLogger(__name__)
 
 # vector constants

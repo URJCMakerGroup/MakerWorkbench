@@ -8,7 +8,6 @@ from filter_stage_fun import filter_stage_fun
 
 __dir__ = os.path.dirname(__file__)
 
-logging.basicConfig(level=logging.DEBUG)
 logger = logging.getLogger(__name__)
 
 maxnum = 1e10000

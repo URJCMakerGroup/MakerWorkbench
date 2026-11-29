@@ -35,8 +35,6 @@ import comps
 from fcfun import V0, VX, VY, VZ, V0ROT, addBox, addCyl, addCyl_pos, fillet_len
 from fcfun import addBolt, addBoltNut_hole, NutHole
 
-logging.basicConfig(level=logging.DEBUG,
-                    format='%(%(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
 
 
